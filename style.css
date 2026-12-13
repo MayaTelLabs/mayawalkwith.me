@@ -5,3 +5,35 @@
   font-weight: normal;
   font-style: condensed;
 }
+
+@font-face {
+  font-family: "DSEG7 Classic";
+  src: url("font/DSEG7Classic-Regular.woff2") format("woff2"), url("font/DSEG7Classic-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.digit {
+  position: relative;
+  z-index: 0;
+  display: inline-block;
+  margin-right: 3px;
+  padding: 4px 6px;
+  background: #000000;
+  color: #00ff3c;
+  font-family: "DSEG7 Classic", monospace;
+  font-size: 36px;
+  line-height: 1;
+}
+
+.digit::before {
+  content: "8";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: inherit;
+  z-index: -1;
+  color: #00260a;
+}
